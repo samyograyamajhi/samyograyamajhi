@@ -48,4 +48,5 @@
 
 ## 📫 Connect with Me
 
-- GitHub: https://github.com/samyograyamajhi
+- Email:rayamajhisamyog1432@gmail.com
+- 
